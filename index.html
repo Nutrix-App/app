@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NutriX</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+       font-family:system-ui,sans-serif;background:#12805c;color:#fff;text-align:center;padding:24px;box-sizing:border-box}
+  h1{font-size:2.6rem;margin:0 0 8px} p{margin:6px 0;line-height:1.5} a{color:#fff}
+  small{opacity:.85}
+</style>
+</head>
+<body>
+<main>
+  <h1>NutriX</h1>
+  <p>Photo-based calorie tracking for Pakistani food.</p>
+  <p id="status"><b>Coming soon.</b></p>
+  <p><small>Final Year Project &middot; Group S26CS044, UCP</small></p>
+</main>
+<script>
+  // After deploying, put the app's address here; the QR code never changes.
+  var APP_URL = "";
+  if (APP_URL) {
+    document.getElementById("status").innerHTML = '<a href="' + APP_URL + '">Open NutriX</a>';
+    location.replace(APP_URL);
+  }
+</script>
+</body>
+</html>
